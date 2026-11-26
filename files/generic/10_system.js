@@ -145,7 +145,7 @@ return baseclass.extend({
 			_('Help & Feedback'),  E('div', { 'style': 'display:flex;gap:8px;align-items:center;' }, [
 				E('a', { 'href': 'https://github.com/MinimaxFlora/ZeroWrt', 'target': '_blank', 'class': 'support-btn' }, _('Project Website')),
 				E('a', { 'href': 'https://github.com/MinimaxFlora/ZeroWrt/issues', 'target': '_blank', 'class': 'support-btn' }, _('Issue Feedback')),
-				E('a', { 'href': 'https://pay.kejizero.xyz', 'target': '_blank', 'class': 'support-btn' }, _('Donation Address'))
+				E('a', { 'href': 'https://pay.tatalvpai.vip', 'target': '_blank', 'class': 'support-btn' }, _('Donation Address'))
 			])
 		];
 
