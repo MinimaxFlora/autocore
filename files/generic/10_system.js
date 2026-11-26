@@ -143,8 +143,8 @@ return baseclass.extend({
 			) : null,
 			_('CPU usage'),    cpuusage.cpuusage,
 			_('Help & Feedback'),  E('div', { 'style': 'display:flex;gap:8px;align-items:center;' }, [
-				E('a', { 'href': 'https://github.com/MinimaxFlora/Firmware-Build', 'target': '_blank', 'class': 'support-btn' }, _('Project Website')),
-				E('a', { 'href': 'https://github.com/MinimaxFlora/Firmware-Build/issues', 'target': '_blank', 'class': 'support-btn' }, _('Issue Feedback')),
+				E('a', { 'href': 'https://github.com/MinimaxFlora/ZeroWrt', 'target': '_blank', 'class': 'support-btn' }, _('Project Website')),
+				E('a', { 'href': 'https://github.com/MinimaxFlora/ZeroWrt/issues', 'target': '_blank', 'class': 'support-btn' }, _('Issue Feedback')),
 				E('a', { 'href': 'https://pay.kejizero.xyz', 'target': '_blank', 'class': 'support-btn' }, _('Donation Address'))
 			])
 		];
